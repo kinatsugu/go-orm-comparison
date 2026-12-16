@@ -14,6 +14,8 @@ Go でデータベースを扱うときによく使われる4つのライブラ�
 
 この表の根拠は下の「結果」で順番に説明します。
 
+各ライブラリの書き方を操作ごとに横並びで見たいときは、[書き方早見表](docs/cheatsheet.md)を読んでください。
+
 ## 用語の説明
 
 - ORM（Object-Relational Mapping）はプログラムの「構造体」とDBの「テーブル」を対応させて、SQLを書かずにDBを操作できるようにする仕組みです。
@@ -200,6 +202,7 @@ make down    # PostgreSQL を止める
 
 ```text
 .
+├── docs/cheatsheet.md          4つのライブラリの書き方早見表
 ├── db/schema.sql               4つで共通のテーブル定義
 ├── sqlc.yaml                   sqlc の設定
 └── internal/
