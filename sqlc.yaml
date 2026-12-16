@@ -1,0 +1,9 @@
+version: "2"
+sql:
+  - engine: postgresql
+    schema: db/schema.sql
+    queries: internal/sqlcstore/query.sql
+    gen:
+      go:
+        package: sqlcgen
+        out: internal/sqlcstore/sqlcgen

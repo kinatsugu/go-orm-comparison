@@ -1,0 +1,5 @@
+internal/entstore/ent/** linguist-generated=true
+internal/entstore/ent/schema/** linguist-generated=false
+internal/entstore/ent/generate.go linguist-generated=false
+internal/sqlcstore/sqlcgen/** linguist-generated=true
+bench/*.txt linguist-generated=true

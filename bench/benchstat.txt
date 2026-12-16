@@ -1,0 +1,90 @@
+goos: linux
+goarch: amd64
+pkg: github.com/kinatsugu/go-orm-comparison/internal/storetest
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+                                     │ bench/result.txt │
+                                     │      sec/op      │
+GetUser/sqlc-4                             76.48µ ±  4%
+GetUser/gorm-4                             100.3µ ± 12%
+GetUser/ent-4                              87.65µ ±  7%
+GetUser/bun-4                              110.1µ ±  8%
+GetUser/bun-default-pgx-4                  76.89µ ±  2%
+CreateUser/sqlc-4                          173.1µ ±  7%
+CreateUser/gorm-4                          195.6µ ±  7%
+CreateUser/ent-4                           210.3µ ±  7%
+CreateUser/bun-4                           241.6µ ± 11%
+CreateUser/bun-default-pgx-4               429.4µ ± 15%
+BulkCreateUsers100/sqlc-4                  1.201m ±  8%
+BulkCreateUsers100/gorm-4                  1.434m ±  6%
+BulkCreateUsers100/ent-4                   1.644m ±  3%
+BulkCreateUsers100/bun-4                   2.057m ±  7%
+BulkCreateUsers100/bun-default-pgx-4       2.285m ±  7%
+CreatePostWithTags/sqlc-4                  1.272m ± 12%
+CreatePostWithTags/gorm-4                  1.469m ± 10%
+CreatePostWithTags/ent-4                   1.388m ±  5%
+CreatePostWithTags/bun-4                   1.492m ± 10%
+CreatePostWithTags/bun-default-pgx-4       1.359m ±  5%
+ListRecentPosts50/sqlc-4                   570.0µ ± 15%
+ListRecentPosts50/gorm-4                   1.224m ± 18%
+ListRecentPosts50/ent-4                    869.1µ ± 14%
+ListRecentPosts50/bun-4                    1.474m ±  9%
+ListRecentPosts50/bun-default-pgx-4        730.0µ ± 24%
+geomean                                    538.7µ
+
+                                     │ bench/result.txt │
+                                     │       B/op       │
+GetUser/sqlc-4                             1.195Ki ± 0%
+GetUser/gorm-4                             5.272Ki ± 0%
+GetUser/ent-4                              4.094Ki ± 0%
+GetUser/bun-4                              6.099Ki ± 0%
+GetUser/bun-default-pgx-4                  5.945Ki ± 0%
+CreateUser/sqlc-4                          1.336Ki ± 0%
+CreateUser/gorm-4                          5.362Ki ± 0%
+CreateUser/ent-4                           2.734Ki ± 0%
+CreateUser/bun-4                           5.834Ki ± 0%
+CreateUser/bun-default-pgx-4               6.302Ki ± 0%
+BulkCreateUsers100/sqlc-4                  96.57Ki ± 0%
+BulkCreateUsers100/gorm-4                  119.4Ki ± 0%
+BulkCreateUsers100/ent-4                   260.7Ki ± 0%
+BulkCreateUsers100/bun-4                   42.96Ki ± 0%
+BulkCreateUsers100/bun-default-pgx-4       48.65Ki ± 0%
+CreatePostWithTags/sqlc-4                  5.858Ki ± 0%
+CreatePostWithTags/gorm-4                  31.60Ki ± 0%
+CreatePostWithTags/ent-4                   18.53Ki ± 0%
+CreatePostWithTags/bun-4                   38.53Ki ± 0%
+CreatePostWithTags/bun-default-pgx-4       37.84Ki ± 0%
+ListRecentPosts50/sqlc-4                   70.44Ki ± 0%
+ListRecentPosts50/gorm-4                   190.9Ki ± 0%
+ListRecentPosts50/ent-4                    88.94Ki ± 0%
+ListRecentPosts50/bun-4                    80.89Ki ± 0%
+ListRecentPosts50/bun-default-pgx-4        79.75Ki ± 0%
+geomean                                    19.43Ki
+
+                                     │ bench/result.txt │
+                                     │    allocs/op     │
+GetUser/sqlc-4                               29.00 ± 0%
+GetUser/gorm-4                               77.00 ± 0%
+GetUser/ent-4                                99.00 ± 0%
+GetUser/bun-4                                39.00 ± 0%
+GetUser/bun-default-pgx-4                    33.00 ± 0%
+CreateUser/sqlc-4                            33.00 ± 0%
+CreateUser/gorm-4                            64.00 ± 0%
+CreateUser/ent-4                             70.00 ± 0%
+CreateUser/bun-4                             31.00 ± 0%
+CreateUser/bun-default-pgx-4                 42.00 ± 0%
+BulkCreateUsers100/sqlc-4                   1.296k ± 0%
+BulkCreateUsers100/gorm-4                   1.448k ± 0%
+BulkCreateUsers100/ent-4                    3.549k ± 0%
+BulkCreateUsers100/bun-4                     590.5 ± 1%
+BulkCreateUsers100/bun-default-pgx-4         591.0 ± 1%
+CreatePostWithTags/sqlc-4                    136.0 ± 0%
+CreatePostWithTags/gorm-4                    376.5 ± 0%
+CreatePostWithTags/ent-4                     446.0 ± 0%
+CreatePostWithTags/bun-4                     155.0 ± 0%
+CreatePostWithTags/bun-default-pgx-4         142.0 ± 0%
+ListRecentPosts50/sqlc-4                    1.272k ± 0%
+ListRecentPosts50/gorm-4                    2.867k ± 0%
+ListRecentPosts50/ent-4                     2.175k ± 0%
+ListRecentPosts50/bun-4                     1.851k ± 0%
+ListRecentPosts50/bun-default-pgx-4         1.835k ± 0%
+geomean                                      256.7
