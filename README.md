@@ -185,7 +185,7 @@ Bun を pgx と組み合わせるときは、書き込みと読み込みのど�
 
 ## 動かし方
 
-Docker と Go 1.25 以上が必要です。
+Docker と Go 1.26 以上が必要です。
 
 ```sh
 make up      # PostgreSQL を起動する
